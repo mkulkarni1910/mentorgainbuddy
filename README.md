@@ -1,16 +1,53 @@
-# AI Mentor Buddy
+# MentorGain 🚀
 
-An intelligent chatbot assistant for mentor-mentee platforms, providing contextual guidance and support to mentors, mentees, and administrators.
+An AI-powered mentoring platform that transforms professional development through intelligent matching, contextual guidance, and seamless mentor-mentee collaboration.
 
-## Overview
+![MentorGain](https://img.shields.io/badge/AI-Powered-blue) ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-green) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-red) ![React](https://img.shields.io/badge/React-Frontend-cyan)
 
-AI Mentor Buddy is a production-ready application that integrates with mentor-mentee platforms to provide:
+## 🌟 Overview
 
-- **Context-aware AI assistance** for mentors, mentees, and administrators
-- **Document-based knowledge retrieval** from organizational resources
-- **Role-based access control** with different capabilities for each user type
-- **Conversation management** with feedback and usage controls
-- **Administrative controls** for platform configuration and governance
+MentorGain is a next-generation mentoring platform powered by OpenAI that revolutionizes professional development through:
+
+- **🤖 AI-Powered Guidance**: Contextual, intelligent responses tailored to each user's role and goals
+- **🎯 Smart Mentor Matching**: AI-driven recommendations based on expertise and compatibility
+- **📁 Intelligent Knowledge Base**: RAG-powered document search and organizational learning
+- **📊 Real-time Analytics**: Live insights into mentoring effectiveness and engagement
+- **🚀 Seamless Integration**: Embeddable widget for existing platforms
+
+## 🚀 Live Demo
+
+Experience MentorGain in action:
+
+```bash
+# Run the AI-powered demo
+python3 ai_powered_demo.py
+# Visit: http://localhost:8003/demo
+```
+
+**Demo Features:**
+- Real OpenAI integration with contextual responses
+- Database-driven user profiles and mentor matching
+- Beautiful Markdown formatting with follow-up questions
+- Role-based interactions (Mentee, Mentor, Admin)
+
+## 🏗️ Tech Stack
+
+**Backend:**
+- **FastAPI** - High-performance Python web framework
+- **PostgreSQL** - Primary database with JSONB support
+- **Redis** - Caching and session management
+- **OpenAI GPT-4** - AI-powered responses and reasoning
+- **MinIO** - Document storage and management
+
+**Frontend:**
+- **React + TypeScript** - Modern web interface
+- **Material-UI** - Professional component library
+- **Zustand** - Lightweight state management
+
+**Infrastructure:**
+- **Docker** - Containerization and deployment
+- **Alembic** - Database migrations
+- **AsyncPG** - High-performance database connector
 
 ## Architecture
 
