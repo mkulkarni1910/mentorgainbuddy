@@ -1,0 +1,94 @@
+# Core FastAPI and web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database and ORM
+sqlalchemy==2.0.23
+alembic==1.13.0
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# Redis for caching and session management
+redis==5.0.1
+aioredis==2.0.1
+
+# Authentication and security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+bcrypt==4.1.2
+
+# HTTP client for external API integration
+httpx==0.25.2
+aiohttp==3.9.1
+
+# AI and ML libraries
+openai==1.3.8
+anthropic==0.7.8
+cohere==4.37
+langchain==0.0.350
+langchain-openai==0.0.2
+sentence-transformers==2.2.2
+
+# Vector database
+pinecone-client==2.2.4
+chromadb==0.4.18
+faiss-cpu==1.7.4
+
+# Document processing
+pypdf==3.17.2
+python-docx==1.1.0
+python-pptx==0.6.23
+openpyxl==3.1.2
+markdown==3.5.1
+beautifulsoup4==4.12.2
+
+# File storage (MinIO/S3)
+minio==7.2.0
+boto3==1.34.0
+
+# Background tasks
+celery==5.3.4
+redis==5.0.1
+
+# API documentation
+fastapi-users==12.1.2
+fastapi-pagination==0.12.14
+
+# Monitoring and logging
+sentry-sdk[fastapi]==1.39.1
+structlog==23.2.0
+python-json-logger==2.0.7
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.2
+factory-boy==3.3.0
+
+# Code quality
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Environment management
+python-dotenv==1.0.0
+
+# Rate limiting
+slowapi==0.1.9
+
+# CORS and middleware
+fastapi-cors==0.0.6
+
+# Data validation and serialization
+pydantic[email]==2.5.0
+email-validator==2.1.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+click==8.1.7
